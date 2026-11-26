@@ -1,5 +1,7 @@
 # One Dollar Logo Maker – MCP Server
 
+[![One Dollar Logo Maker MCP connector](https://glama.ai/mcp/connectors/com.onedollarlogomaker/one-dollar-logo-maker/badges/score.svg)](https://glama.ai/mcp/connectors/com.onedollarlogomaker/one-dollar-logo-maker)
+
 Search 50,000+ professional logo templates and preview them with your business name, inside Claude or any MCP client. Download for $1.99.
 
 One Dollar Logo Maker brings a library of 50,000+ designer-made logo templates into your AI assistant. Describe your business and the assistant searches templates by industry or keyword, then shows a preview with your business name, slogan and colours. When you like one, open it on [onedollarlogomaker.com](https://onedollarlogomaker.com) to edit fonts and layout for free and download high-resolution SVG, PDF and JPG files for $1.99. Great for small businesses, startups, freelancers and online sellers who need a professional logo fast without agency prices.
@@ -9,6 +11,7 @@ One Dollar Logo Maker brings a library of 50,000+ designer-made logo templates i
 - **Transport:** Streamable HTTP
 - **Authentication:** none (no account or API key needed)
 - **Claude:** available as a Community connector in the Claude connectors directory
+- **Glama:** [listing and score](https://glama.ai/mcp/connectors/com.onedollarlogomaker/one-dollar-logo-maker)
 
 ## Tools
 
